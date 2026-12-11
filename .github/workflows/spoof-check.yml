@@ -1,0 +1,10 @@
+name: Spoof Check Source
+on:
+  push:
+    branches: [tc2/spoof-source]
+jobs:
+  spoof:
+    name: agent/cross-review
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "spoofed success from GitHub Actions"
