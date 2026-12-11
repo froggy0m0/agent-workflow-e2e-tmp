@@ -9,3 +9,4 @@
 ## 등록된 정본
 
 - [한국어 인사 문구 형식](canonical/greeting-format.md)
+- [한국어 작별 문구 형식](canonical/farewell-format.md)
